@@ -1,0 +1,50 @@
+body {
+    background-color: #f5efe6;
+    color: #4b3f2f;
+    font-family: Arial, sans-serif;
+}
+
+.custom-card {
+    border: 2px solid #b7a58a;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    border-color: #6f8f72;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.navbar-brand {
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+.dark-mode {
+    background-color: #1f1f1f;
+    color: #f5f5f5;
+}
+
+.dark-mode .bg-light {
+    background-color: #2c2c2c !important;
+    color: #f5f5f5;
+}
+
+.dark-mode .card {
+    background-color: #2c2c2c;
+    color: #f5f5f5;
+}
+
+.dark-mode .card-title {
+    color: #9bd49b;
+}
+
+.dark-mode footer {
+    background-color: #111 !important;
+}

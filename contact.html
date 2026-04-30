@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body class="pt-5">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pet Advice</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="dogs.html">Dogs</a></li>
+                <li class="nav-item"><a class="nav-link" href="cats.html">Cats</a></li>
+                <li class="nav-item"><a class="nav-link" href="exotic.html">Exotic Pets</a></li>
+                <li class="nav-item"><a class="nav-link" href="components.html">Components</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5 pt-5">
+        <section class="card p-4 shadow-sm">
+            <h2>Pet Care Form</h2>
+            
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Your Name:</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Bidanova Nurai">
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">Your Email:</label>
+                    <input type="email" id="email" name="email" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="color" class="form-label">Favorite Color:</label>
+                    <input type="color" id="color" name="color" class="form-control form-control-color">
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label">Your Message:</label>
+                    <textarea id="message" name="message" class="form-control" rows="4" placeholder="Write your question about pet care..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-success">Send</button>
+            </form>
+        </section>
+
+        <section class="mt-5">
+            <h2>Contact Information</h2>
+            <p>Email: animalcare@example.com</p>
+            <p>Location: Astana, Kazakhstan</p>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">Animal Care and Pet Advice © 2026</p>
+        <p class="mb-0">Created for Web Technologies Assignment</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

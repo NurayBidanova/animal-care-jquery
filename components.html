@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Practice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { padding-top: 56px; } /* Отступ под липкое меню */
+        .carousel-item img { height: 500px; object-fit: cover; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top shadow">
+        <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Pet Care Pro</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="dogs.html">Dogs</a></li>
+                <li class="nav-item"><a class="nav-link" href="cats.html">Cats</a></li>
+                <li class="nav-item"><a class="nav-link" href="exotic.html">Exotic Pets</a></li>
+                <li class="nav-item"><a class="nav-link" href="components.html">Components</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                
+        </ul>
+    </div>
+</div>
+        </nav>
+
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="3000">
+        <img src="images/dog.jpg" class="d-block w-100" alt="Dogs">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Loyal Companions</h5>
+            <p>Learn how to keep your dogs happy and healthy.</p>
+        </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="3000">
+        <img src="images/cat.jpg" class="d-block w-100" alt="Cats">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Independent Friends</h5>
+            <p>Tips for perfect cat grooming and nutrition.</p>
+        </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="3000">
+        <img src="images/exotic.jpg" class="d-block w-100" alt="Exotic">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Exotic Wonders</h5>
+            <p>Special care for unique pets.</p>
+        </div>
+    </div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+</button>
+        </div>
+
+    <div class="container mt-5 p-4 bg-light rounded">
+      
+        <div id="demoText" class="text-center p-3 border rounded bg-white">
+            🐾 Pet care tips just one click away 🐾
+        </div>
+        
+        <div class="text-center mt-3">
+            <button id="hideBtn" class="btn btn-danger">Hide</button>
+            <button id="showBtn" class="btn btn-success">Show</button>
+            <button id="toggleBtn" class="btn btn-warning">Toggle</button>
+        </div>
+
+    <hr class="my-4">
+
+    <h4 class="text-center mt-4">🐕 Fade Effects for Image 🐕</h4>
+    
+    <div class="text-center">
+        <img id="demoImage" src="images/dog.jpg" alt="Dog" style="width: 300px; border-radius: 20px;" class="mt-3 mb-3">
+    </div>
+
+    <div class="text-center mt-2">
+        <button id="fadeOutBtn" class="btn btn-secondary">Fade Out</button>
+        <button id="fadeInBtn" class="btn btn-primary">Fade In</button>
+        <button id="fadeToggleBtn" class="btn btn-info">Fade Toggle</button>
+    </div>
+    <hr class="my-4">
+
+    <h4 class="text-center mt-4">📋 Slide Effects - Collapsible Panel 📋</h4>
+
+    <div class="text-center mt-3">
+        <button id="slideDownBtn" class="btn btn-outline-success">Show Panel</button>
+        <button id="slideUpBtn" class="btn btn-outline-danger">Hide Panel</button>
+        <button id="slideToggleBtn" class="btn btn-outline-warning">Toggle Panel</button>
+    </div>
+    
+    <div id="slidePanel" class="mt-3 p-4 bg-white border rounded shadow" style="display: none;">
+        <h5 class="text-success text-center">🐾 Quick Pet Care Tips 🐾</h5>
+        <ul class="mt-3">
+            <li>🐕 Walk your dog twice a day</li>
+            <li>🐈 Brush your cat's fur regularly</li>
+            <li>🦎 Keep exotic pets warm and humid</li>
+            <li>💧 Always provide fresh water</li>
+            <li>🏥 Visit the vet once a year</li>
+        </ul>
+    </div>
+    <hr class="my-4">
+
+    <h4 class="text-center mt-4">📝 My Pet Care Checklist 📝</h4>
+
+    <div class="row mt-3">
+        <div class="col-md-6 offset-md-3">
+            <div class="input-group mb-3">
+                <input type="text" id="newItemInput" class="form-control" placeholder="Enter a task...">
+                <button id="addItemBtn" class="btn btn-success">➕ Add Item</button>
+            </div>
+
+            <ul id="todoList" class="list-group">
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    🐕 Walk the dog
+                    <button class="removeBtn btn btn-sm btn-danger">Remove</button>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    🐈 Feed the cat
+                    <button class="removeBtn btn btn-sm btn-danger">Remove</button>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    🦎 Clean reptile tank
+                    <button class="removeBtn btn btn-sm btn-danger">Remove</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+        <hr class="my-4">
+
+    <h4 class="text-center mt-4">🖼️ Change Image & Link Demo 🖼️</h4>
+
+    <div class="row text-center">
+        <div class="col-md-6">
+            <div class="card p-3 shadow-sm">
+                <h5>🐕 Change Image</h5>
+                <img id="changeableImage" src="images/dog.jpg" alt="Pet" style="width: 200px; border-radius: 20px;" class="mt-2 mb-2">
+                <div>
+                    <button id="dogImageBtn" class="btn btn-sm btn-success mt-2">Show Dog</button>
+                    <button id="catImageBtn" class="btn btn-sm btn-primary mt-2">Show Cat</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card p-3 shadow-sm">
+                <h5>🔗 Change Link</h5>
+                <p>Click this link:</p>
+                <a id="changeableLink" href="https://www.akc.org/" target="_blank">🐾 Read Pet Tips 🐾</a>
+                <div class="mt-3">
+                    <button id="link1Btn" class="btn btn-sm btn-secondary">Link to AKC</button>
+                    <button id="link2Btn" class="btn btn-sm btn-info">Link to ASPCA</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        <hr class="my-4">
+
+    <h4 class="text-center mt-4">📦 Animated Square 📦</h4>
+
+    <div class="text-center mt-3">
+        <button id="animateBtn" class="btn btn-danger btn-lg">Start Animation</button>
+        <button id="resetAnimateBtn" class="btn btn-secondary btn-lg">Reset</button>
+    </div>
+
+    <div class="position-relative mt-4" style="height: 400px; background-color: #f0f0f0; border-radius: 20px; overflow: hidden;">
+        <div id="animatedBox" style="width: 100px; height: 100px; background-color: #2e7d32; position: absolute; top: 20px; left: 20px; border-radius: 15px;">
+        </div>
+    </div>
+        <hr class="my-4">
+
+    <h4 class="text-center mt-4">📚 FAQ - Accordion Menu 📚</h4>
+
+    <div class="accordion-demo mt-3">
+        <div class="card mb-2">
+            <div class="card-header bg-success text-white" style="cursor: pointer;" id="q1">
+                <h5 class="mb-0">🐕 How often should I walk my dog?</h5>
+            </div>
+            <div class="answer" style="display: none;">
+                <div class="card-body">
+                    Most dogs need at least 30 minutes of exercise twice a day. Active breeds may need more!
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-2">
+            <div class="card-header bg-success text-white" style="cursor: pointer;" id="q2">
+                <h5 class="mb-0">🐈 How to keep my cat's teeth clean?</h5>
+            </div>
+            <div class="answer" style="display: none;">
+                <div class="card-body">
+                    Brush your cat's teeth 2-3 times a week with special cat toothpaste and a soft brush.
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-2">
+            <div class="card-header bg-success text-white" style="cursor: pointer;" id="q3">
+                <h5 class="mb-0">🦎 Do reptiles need special lighting?</h5>
+            </div>
+            <div class="answer" style="display: none;">
+                <div class="card-body">
+                    Yes! Most reptiles need UVB lighting for 10-12 hours daily to produce vitamin D3.
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <section class="container mt-5">
+        <h2 class="text-center mb-4 display-6">Our Features</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+    <div class="card h-100 shadow-sm">
+        <div class="card-body">
+            <h5 class="card-title text-success">Health Nutrition</h5>
+            <p class="card-text">Proper feeding is the foundation of a long life for your pet.</p>
+            <a href="#" class="btn btn-success">Read more</a>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="card h-100 shadow-sm border-success">
+        <div class="card-body">
+            <h5 class="card-title text-success">Daily Activity</h5>
+            <p class="card-text">Regular exercise prevents obesity and improves behavior.</p>
+            <a href="#" class="btn btn-success">Read more</a>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4">
+    <div class="card h-100 shadow-sm">
+        <div class="card-body">
+            <h5 class="card-title text-success">Grooming Tips</h5>
+            <p class="card-text">Keep the coat shiny and skin healthy with professional tips.</p>
+            <a href="#" class="btn btn-success">Read more</a>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<p><strong>Assignment 5</strong></p>
+    <p>Developed by: Iradat Maidan, Nuray Bidanova</p>
+</body>
+</html>

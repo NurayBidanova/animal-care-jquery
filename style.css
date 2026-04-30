@@ -1,0 +1,174 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efe6;
+    color: #4b3f2f;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Element selector */
+p {
+    color: #4b3f2f;
+    font-size: 18px;
+}
+
+/* Class selector */
+.priority-class {
+    color: blue;
+}
+
+/* ID selector */
+#priority-text {
+    color: green;
+}
+
+#main-header {
+    background-color: #6f8f72;
+    text-align: center;
+    padding: 25px;
+    color: #ffffff;
+}
+
+.subtitle {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 15px 0 0 0;
+    padding: 0;
+}
+
+.nav-list li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-list a:hover {
+    background-color: #d9c7a2;
+    color: #4b3f2f;
+}
+
+main {
+    padding: 30px;
+}
+
+section {
+    background-color: #fffaf3;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #b7a58a;
+    border-radius: 12px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #5c6f52;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+h3 {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+/* Alignment classes */
+.left-text {
+    text-align: left;
+}
+
+.right-text {
+    text-align: right;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.justify-text {
+    text-align: justify;
+}
+
+/* Profile card */
+.profile-card {
+    width: 280px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fdfaf6;
+    border: 3px solid #b7a58a;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+#featured-card {
+    background-color: #f8f1e7;
+}
+
+.profile-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.card-text {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.profile-card:hover {
+    background-color: #e8f0e3;
+    border-color: #6f8f72;
+    transform: scale(1.03);
+}
+
+/* Font family demo */
+.serif-text {
+    font-family: Georgia, serif;
+}
+
+.sans-text {
+    font-family: Arial, sans-serif;
+}
+
+.mono-text {
+    font-family: "Courier New", monospace;
+    background-color: #eee6d8;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #4b3f2f;
+    color: #fdfaf6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Practice 2 - Responsive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Добавим немного отступа для красоты */
+        section { padding: 60px 0; }
+        .bg-custom { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top shadow">
+    <div class="container text-center my-3">
+    <div id="clock" style="font-weight: bold; color: #28a745;"></div>
+</div>
+<div class="container text-center my-4">
+    <button class="btn btn-outline-success" onclick="changeBackground()">Сменить цвет</button>
+</div>
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Pet Advice</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="dogs.html">Dogs</a></li>
+                <li class="nav-item"><a class="nav-link" href="cats.html">Cats</a></li>
+                <li class="nav-item"><a class="nav-link" href="exotic.html">Exotic Pets</a></li>
+                <li class="nav-item"><a class="nav-link" href="components.html">Components</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="bg-success text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Responsive Pet World</h1>
+            <p class="lead">Discover how to care for your animals on any device.</p>
+            <a href="#content" class="btn btn-outline-light btn-lg mt-3">Explore More</a>
+        </div>
+    </header>
+
+    <main id="content" class="container my-5">
+        
+        <div class="row align-items-center mb-5">
+            <div class="col-sm-12 col-md-6">
+                <img src="images/dog.jpg" class="img-fluid rounded shadow" alt="Dog Care">
+            </div>
+            <div class="col-sm-12 col-md-6 p-4">
+                <h2 class="text-success">Dog Training Essentials</h2>
+                <p>Dogs need mental stimulation just as much as physical exercise. Learn the best techniques for positive reinforcement training.</p>
+                <button class="btn btn-primary">Primary Action</button>
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-sm-12 col-md-6 order-2 order-md-1 p-4 text-md-end">
+                <h2 class="text-info">Cat Nutrition</h2>
+                <p>Cats are obligate carnivores. This means they require nutrients found only in animal products. Find the right balance for your kitten.</p>
+                <button class="btn btn-info text-white">Info Details</button>
+            </div>
+            <div class="col-sm-12 col-md-6 order-1 order-md-2">
+                <img src="images/cat.jpg" class="img-fluid rounded shadow" alt="Cat Care">
+            </div>
+        </div>
+
+        <div class="row justify-content-center bg-custom p-5 rounded">
+            <div class="col-md-8 text-center">
+                <h3 class="mb-4">Watch Our Pet Guide</h3>
+                <div class="ratio ratio-16x9">
+                    <div class="row justify-content-center mt-5">
+    <div class="col-md-8 text-center">
+        <h3 class="mb-4">Watch Our Pet Guide</h3>
+        <div class="ratio ratio-16x9">
+            <div class="row justify-content-center mt-5">
+    <div class="col-md-8 text-center">
+        <h3 class="mb-4">Watch Our Pet Guide</h3>
+        <div class="ratio ratio-16x9">
+            <iframe 
+                src="https://www.youtube.com/embed/iYAx3IM41-0?autoplay=1&mute=1" 
+                allow="autoplay; encrypted-media" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        <p class="mt-2 text-muted small">(Видео запустится само без звука из-за правил Safari/Chrome)</p>
+    </div>
+</div>
+</iframe>
+            </iframe>
+        </div>
+        <button class="btn btn-warning mt-3">Warning Button</button> 
+    </div>
+</div>
+                </div>
+                <button class="btn btn-warning mt-4 text-dark">Watch More Videos</button>
+            </div>
+        </div>
+    </main>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Practice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="bg-success text-white text-center py-5">
+        <div class="container">
+            <h1>Responsive Pet World</h1>
+            <p>Title and subtitle</p>
+            <button class="btn btn-outline-light">Header Button</button>
+        </div>
+    </header>
+
+    <main id="content" class="container my-5">
+        
+        <div class="row align-items-center mb-5">
+            <div class="col-sm-12 col-md-6"> 
+                <img src="images/dog.jpg" class="img-fluid rounded shadow" alt="Dog">
+            </div>
+            <div class="col-sm-12 col-md-6 p-3"> 
+                <h2 class="text-success">Dog Training</h2>
+                <p>Positive reinforcement is key.</p>
+                <button class="btn btn-primary">Primary Button</button> 
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-sm-12 col-md-6 order-2 order-md-1 p-3 text-center"> 
+                <h2 class="text-info">Cat Nutrition</h2>
+                <p>Healthy food for a healthy life.</p>
+                <button class="btn btn-info">Info Button</button> 
+            </div>
+            <div class="col-sm-12 col-md-6 order-1 order-md-2">
+                <img src="images/cat.jpg" class="img-fluid rounded shadow" alt="Cat">
+            </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+            <div class="col-md-8 text-center">
+                <h3>Pet Care Guide</h3>
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ" allowfullscreen></iframe>
+                </div>
+                <button class="btn btn-warning mt-3">Warning Button</button> 
+            </div>
+        </div>
+    </main>
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>Contact info: mail@example.com</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>Email: help@petcare.com</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <p>Instagram | Facebook</p>
+                </div>
+            </div>
+            <hr>
+            <p class="mb-0">© 2026 Pet Care Practice. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<p><strong>Assignment 4</strong></p>
+    <p>Developed by: Iradat Maidan, Nuray Bidanova</p>
+</body>
+</html>
